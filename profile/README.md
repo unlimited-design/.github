@@ -4,6 +4,14 @@
 
 [**Unlimited Motion →**](https://github.com/unlimited-design/unlimited-motion) · [**Motion Bench →**](https://github.com/unlimited-design/motion-bench) · [Agent Skill](https://github.com/unlimited-design/unlimited-motion/blob/main/SKILL.md) · [示例工程](https://github.com/unlimited-design/unlimited-motion/tree/main/examples)
 
+## 选一个起点
+
+| 你想做的事 | 项目 | 产物 |
+| --- | --- | --- |
+| 把一张图做成带字幕的短片 | [Studio](https://github.com/unlimited-design/unlimited-studio) · 公开 | 可编辑工程、表演和视频 |
+| 改关节、落脚时刻或相机曲线 | [Motion](https://github.com/unlimited-design/unlimited-motion) · 公开 | 画稿、骨骼、动作脚本与本地渲染结果 |
+| 比较两版成片的动作质量 | [Bench](https://github.com/unlimited-design/motion-bench) · 公开 | 标准题库、自动盲评、GSB 对比与可视化报告 |
+
 ## 一只狐狸，十二秒的山路
 
 [![《Last Light》动画预览。背灯的狐狸沿渡槽奔向山口，点击查看有声成片。](https://raw.githubusercontent.com/unlimited-design/unlimited-motion/1780bc68d1751f59efc5d1d8b21ba94c50879f04/docs/media/cover.webp)](https://github.com/unlimited-design/unlimited-motion/blob/main/docs/media/last-light.mp4)
