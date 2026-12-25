@@ -1,44 +1,36 @@
 ![Unlimited Design · 把一张画，演成一场戏。](./brand/cover.png)
 
-**Unlimited Design** 为二维动画创作者开发工具。用一句话描述角色该怎么演，再打开工程，细调落脚、回头和镜头停留的时刻。
+**[Studio 工作台](https://github.com/unlimited-design/unlimited-studio) · [Motion 引擎](https://github.com/unlimited-design/unlimited-motion) · [Bench 评测](https://github.com/unlimited-design/motion-bench)**
 
-[**Unlimited Motion →**](https://github.com/unlimited-design/unlimited-motion) · [**Motion Bench →**](https://github.com/unlimited-design/motion-bench) · [Agent Skill](https://github.com/unlimited-design/unlimited-motion/blob/main/SKILL.md) · [示例工程](https://github.com/unlimited-design/unlimited-motion/tree/main/examples)
+**Unlimited Design** 是一组开源的二维动画工具。你可以在 Studio 里做一条短片，用 Motion 调整角色的表演，再用 Motion Bench 比较两版动作。
 
-## 选一个起点
+## 从第一条短片开始
 
-| 你想做的事 | 项目 | 产物 |
-| --- | --- | --- |
-| 把一张图做成带字幕的短片 | [Studio](https://github.com/unlimited-design/unlimited-studio) · 公开 | 可编辑工程、表演和视频 |
-| 改关节、落脚时刻或相机曲线 | [Motion](https://github.com/unlimited-design/unlimited-motion) · 公开 | 画稿、骨骼、动作脚本与本地渲染结果 |
-| 比较两版成片的动作质量 | [Bench](https://github.com/unlimited-design/motion-bench) · 公开 | 标准题库、自动盲评、GSB 对比与可视化报告 |
+| [月亮为什么会变弯？](https://github.com/unlimited-design/unlimited-studio/blob/main/docs/media/moon.mp4) | [指南针小跳](https://github.com/unlimited-design/unlimited-studio/blob/main/docs/media/compass.mp4) | [梅下追蝶](https://github.com/unlimited-design/unlimited-studio/blob/main/docs/media/plum.mp4) |
+| :---: | :---: | :---: |
+| [![Q 版讲解员与月相图解](./brand/moon.webp)](https://github.com/unlimited-design/unlimited-studio/blob/main/docs/media/moon.mp4) | [![山谷里的指南针起跳落地](./brand/compass.webp)](https://github.com/unlimited-design/unlimited-studio/blob/main/docs/media/compass.mp4) | [![剪纸人物跟着金蝶转动视线](./brand/plum.webp)](https://github.com/unlimited-design/unlimited-studio/blob/main/docs/media/plum.mp4) |
+| Q 版讲解员 · 10 秒 | SVG 动效 · 3 秒 | 剪纸动画 · 12 秒 |
 
-## 一只狐狸，十二秒的山路
+第一次用，建议先试中间这枚指南针。[打开 Studio 的本地教程](https://github.com/unlimited-design/unlimited-studio#先试一段本地动画)，导入现成 SVG，选「小跳后落地」。装好工作台后，这一步无需模型或 API Key。
 
-[![《Last Light》动画预览。背灯的狐狸沿渡槽奔向山口，点击查看有声成片。](https://raw.githubusercontent.com/unlimited-design/unlimited-motion/1780bc68d1751f59efc5d1d8b21ba94c50879f04/docs/media/cover.webp)](https://github.com/unlimited-design/unlimited-motion/blob/main/docs/media/last-light.mp4)
+制作讲解视频时，想改一句台词，可以在[作品库](https://github.com/unlimited-design/unlimited-studio#在作品库修改分镜)里选中那一镜，重新配音并保存新版。
 
-**Last Light** · [看有声成片](https://github.com/unlimited-design/unlimited-motion/blob/main/docs/media/last-light.mp4) / [拆开这一镜](https://github.com/unlimited-design/unlimited-motion/tree/main/examples/last-light)
+## 让狐狸跳得低一点
 
-狐狸跑过渡槽，越过路坎，在星盘前放慢脚步。整段表演只用了一张分层画稿。沿着下面三个文件，你可以看清它是怎么动起来的。
+[![《Last Light》动画预览，提灯信使沿着渡槽奔向山口。](https://raw.githubusercontent.com/unlimited-design/unlimited-motion/1780bc68d1751f59efc5d1d8b21ba94c50879f04/docs/media/cover.webp)](https://github.com/unlimited-design/unlimited-motion/blob/main/docs/media/last-light.mp4)
 
-| 想改什么 | 从这里开始 |
-| --- | --- |
-| 换一盏灯，保留角色的动作 | [角色画稿 · courier.svg](https://github.com/unlimited-design/unlimited-motion/blob/main/assets/cast/courier.svg) |
-| 调整尾巴、四肢和头部的支点 | [骨骼绑定 · rig.json](https://github.com/unlimited-design/unlimited-motion/blob/main/examples/last-light/rig.json) |
-| 把起跳提早一点，让镜头多等一拍 | [动作与镜头 · take.json](https://github.com/unlimited-design/unlimited-motion/blob/main/examples/last-light/take.json) |
+**Last Light** · [看 12 秒有声成片](https://github.com/unlimited-design/unlimited-motion/blob/main/docs/media/last-light.mp4) · [打开 Motion 示例](https://github.com/unlimited-design/unlimited-motion/tree/main/examples/last-light)
 
-打开动作脚本，找到第 6.05 秒的关键帧。这里的 `"lift": 37` 控制腾空高度，前后两个关键帧的 `lift` 都是 0。把 37 改小，狐狸就会跳得更低。
+狐狸跑过渡槽，在第 6.05 秒腾空。想改变这一跳，保留[角色画稿](https://github.com/unlimited-design/unlimited-motion/blob/main/assets/cast/courier.svg)和[骨骼绑定](https://github.com/unlimited-design/unlimited-motion/blob/main/examples/last-light/rig.json)，把[动作脚本](https://github.com/unlimited-design/unlimited-motion/blob/main/examples/last-light/take.json)中的 `"lift": 37` 调小，再渲染一次。
 
-想试试人物表演？看看 [Sweet Dreams 的三轮修改](https://github.com/unlimited-design/unlimited-motion/tree/main/examples/sweet-dreams)，同一张人像，三种不同的反应。
+也可以用 [Agent Skill](https://github.com/unlimited-design/unlimited-motion/blob/main/SKILL.md) 描述动作，或从 [CLI 快速开始](https://github.com/unlimited-design/unlimited-motion#快速开始)直接出片。
 
-## 动作生成得对不对，用同一套标准来比
+## 怎么知道动作改对了？
 
-[Motion Bench](https://github.com/unlimited-design/motion-bench) 是面向 Unlimited Motion 的视频运动评测工具。它不只判断视频能否播放，还会按固定任务和验收点检查动作是否完成，帮助定位版本迭代中的改进和退步。
+以「园丁搬花盆」为例。园丁有没有先屈膝？花盆离地时，双手还扶着盆沿吗？最后有没有站直，把花盆举到腰部？
 
-- **标准测试集**：人物、动物、多物体、科普、绘本五类场景，共 40 道任务、120 个验收点。
-- **细粒度评估**：覆盖轨迹、肢体动作、时序、接触物理、空间连续性、镜头等 10 个运动维度。
-- **自动化盲评**：支持本地视频或 HTTP 生成服务，结合动态关键帧和视觉裁判进行匿名 A/B 对比。
-- **可复现报告**：自动输出验收通过率、GSB 胜负、失败原因和耗时，生成双视频对比网页。
+[**Motion Bench**](https://github.com/unlimited-design/motion-bench) 用同一组验收点比较两版视频。五类场景共 40 道题、120 个验收点。可以先跑[离线演示](https://github.com/unlimited-design/motion-bench#快速开始)看双视频报告，再用自己的素材和视觉裁判做[正式评测](https://github.com/unlimited-design/motion-bench#对比两版成片)。
 
-[查看题库、评测方法与报告 →](https://github.com/unlimited-design/motion-bench)
+---
 
-[使用指南](https://github.com/unlimited-design/unlimited-motion#快速开始) · [工程格式](https://github.com/unlimited-design/unlimited-motion/blob/main/docs/format.md) · [反馈问题](https://github.com/unlimited-design/unlimited-motion/issues)
+**反馈问题**　[Studio](https://github.com/unlimited-design/unlimited-studio/issues) · [Motion](https://github.com/unlimited-design/unlimited-motion/issues) · [Bench](https://github.com/unlimited-design/motion-bench/issues)
