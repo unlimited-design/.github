@@ -1,4 +1,4 @@
-![Unlimited Design · 把一张画，演成一场戏。](./brand/cover.png)
+![Unlimited Studio · 从一句话、一张图，到一部动画。](./brand/cover.png)
 
 **[Studio 工作台](https://github.com/unlimited-design/unlimited-studio) · [Motion 引擎](https://github.com/unlimited-design/unlimited-motion) · [Bench 评测](https://github.com/unlimited-design/motion-bench)**
 
